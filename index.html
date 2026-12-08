@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shalini Thakur Portfolio</title>
+<meta name="description" content="Clinical research data management professional with 6 years across CRO, hospital and academic settings. PharmD, MS Health Informatics.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shalinithakur23.github.io/">
+<meta property="og:title" content="Shalini Thakur | Clinical Research Data Management">
+<meta property="og:description" content="Clinical research data management professional with 6 years across CRO, hospital and academic settings. PharmD, MS Health Informatics.">
+<meta property="og:image" content="https://shalinithakur23.github.io/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,6 +40,83 @@ h2{font-size:clamp(30px,3.6vw,44px);font-weight:600}
 .chips span{font-size:13px;font-weight:500;background:var(--chip);color:var(--blue);border-radius:999px;padding:3px 11px;white-space:nowrap}
 .dim{opacity:.28;transition:opacity .2s}
 .hit{outline:2px solid var(--red);outline-offset:2px}
+.art .ck{stroke-dasharray:24;stroke-dashoffset:24;animation:ck 9s ease infinite both}
+@keyframes ck{0%{stroke-dashoffset:24}6%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:24}}
+.art .qq{animation:qq 9s ease infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes qq{0%,45%{opacity:1;transform:scale(1)}40%{transform:scale(1.18)}52%,100%{opacity:0;transform:scale(.6)}}
+.art .qok{stroke-dasharray:24;stroke-dashoffset:24;animation:qok 9s ease infinite both}
+@keyframes qok{0%,52%{stroke-dashoffset:24}60%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:24}}
+.art .bar{transform-box:fill-box;transform-origin:bottom;animation:bar 9s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes bar{0%{transform:scaleY(0)}10%,92%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+.art .trend{stroke-dasharray:1;stroke-dashoffset:1;animation:tr 9s ease infinite both}
+@keyframes tr{0%,10%{stroke-dashoffset:1}24%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.art .tip{animation:tip 9s ease infinite both}
+@keyframes tip{0%,22%{opacity:0}26%,92%{opacity:1}100%{opacity:0}}
+.art .pill{animation:fl 4s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-8px)}}
+.art .scan{animation:sc 9s linear infinite}
+@keyframes sc{0%{transform:translateY(0);opacity:0}5%{opacity:.5}60%{transform:translateY(180px);opacity:.5}65%,100%{transform:translateY(180px);opacity:0}}
+.path::after{content:"";position:absolute;left:0;top:9px;height:2px;width:100%;background:#8cc8ff;transform-origin:left;animation:pf 2.2s ease-out .3s both}
+@keyframes pf{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.stop::before{animation:pop .5s ease-out both;z-index:1}
+.stop:nth-child(1)::before{animation-delay:.3s}.stop:nth-child(2)::before{animation-delay:.75s}.stop:nth-child(3)::before{animation-delay:1.2s}.stop:nth-child(4)::before{animation-delay:1.65s}.stop:nth-child(5)::before{animation-delay:2.1s}
+@keyframes pop{0%{transform:scale(.3)}70%{transform:scale(1.3)}100%{transform:scale(1)}}
+.stop.now::before{box-shadow:0 0 0 0 rgba(140,200,255,.6);animation:pop .5s ease-out 2.1s both,ring 2s ease-out 2.8s infinite}
+@keyframes ring{to{box-shadow:0 0 0 12px rgba(140,200,255,0)}}
+.join i{background:linear-gradient(var(--red) 0 0) 0 0/100% 40% no-repeat,color-mix(in srgb,var(--red) 30%,transparent);animation:fd 1.6s linear infinite}
+@keyframes fd{from{background-position:0 -10px}to{background-position:0 20px}}
+.vis{transition:transform .25s ease,box-shadow .25s ease}
+.case:hover .vis{transform:translateY(-4px);box-shadow:0 12px 30px -18px rgba(10,42,74,.45)}
+#mxb tr:hover{background:var(--tint)}
+.cell{transition:transform .15s ease}
+.cell:hover{transform:translateY(-2px)}
+.srow{transition:background .2s}
+.srow:hover{background:color-mix(in srgb,var(--chip) 60%,transparent)}
+h2 .ico{width:.95em;height:.95em;flex:none;margin-right:.35em;vertical-align:-.12em;display:inline-block}
+.i-cyc .spin{transform-origin:20px 20px;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.i-mag .sweep{animation:sw 4s ease-in-out infinite alternate}
+@keyframes sw{from{transform:translate(-12px,8px)}to{transform:translate(0,0)}}
+.i-clip .tick{stroke-dasharray:14;animation:tk 3.5s ease infinite}
+@keyframes tk{0%{stroke-dashoffset:14}30%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:14}}
+.bub{animation:bu 2.4s ease-in infinite}
+.bub.b2{animation-delay:.8s}.bub.b3{animation-delay:1.6s}
+@keyframes bu{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-16px);opacity:0}}
+.i-cap .tassel{transform-origin:33px 16px;animation:ts 2.6s ease-in-out infinite alternate}
+@keyframes ts{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.lab{width:100%;max-width:300px;height:auto;justify-self:end}
+.lab .lb{transform-box:fill-box;transform-origin:bottom;animation:lb 2s ease-in-out infinite alternate}
+.lab .l2{animation-delay:.3s}.lab .l3{animation-delay:.6s}.lab .l4{animation-delay:.9s}
+@keyframes lb{from{transform:scaleY(.4)}to{transform:scaleY(1)}}
+.lab .who{transform-origin:80px 150px;animation:nod 3s ease-in-out infinite}
+@keyframes nod{0%,100%{transform:rotate(0)}50%{transform:rotate(2deg)}}
+.spark{transform-box:fill-box;transform-origin:center;animation:sp 2.8s ease-in-out infinite}
+.spark.s2{animation-delay:1.4s}
+@keyframes sp{0%,100%{transform:scale(.6);opacity:.3}50%{transform:scale(1.1);opacity:1}}
+.rbox{align-self:start}
+.rart{width:100%;max-width:200px;height:auto;display:block;margin-left:auto}
+.rart .ecg{stroke-dasharray:28 72;animation:ecg 2.6s linear infinite}
+@keyframes ecg{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.rart .capb{animation:fl 3s ease-in-out infinite alternate}
+.rart .tas{transform-origin:126px 46px;animation:ts 2.4s ease-in-out infinite alternate}
+.rart .mv{animation:mv 2.4s ease-in-out infinite}.rart .m2{animation-delay:1.2s}
+@keyframes mv{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(28px);opacity:0}}
+.rart .sc{transform-box:fill-box;transform-origin:left;animation:scf 4s ease infinite}
+.rart .s2{animation-delay:.5s}.rart .s3{animation-delay:1s}
+@keyframes scf{0%{transform:scaleX(0)}30%,85%{transform:scaleX(var(--w,.8))}100%{transform:scaleX(0)}}
+.rart .s1{--w:.7}.rart .s2{--w:.45}.rart .s3{--w:.9}
+.rart .cap2{animation:fl 3s ease-in-out infinite alternate}
+.rart .fb{transform-box:fill-box;transform-origin:left;animation:fbf 5s ease infinite}
+.rart .f2{animation-delay:.4s}.rart .f3{animation-delay:.8s}
+@keyframes fbf{0%{transform:scaleX(0)}20%,88%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.rart .fck{stroke-dasharray:30;animation:fck 5s ease infinite}
+@keyframes fck{0%,30%{stroke-dashoffset:30}42%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:30}}
+.em{position:relative;display:inline-block}
+.emb{background:transparent;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.emm{position:absolute;left:0;top:calc(100% + 8px);z-index:20;min-width:220px;background:#fff;border-radius:10px;box-shadow:0 14px 40px -12px rgba(0,0,0,.45);padding:6px;display:flex;flex-direction:column}
+.emm[hidden]{display:none}
+.emm a,.emm button{display:block;text-align:left;padding:11px 12px;border-radius:7px;color:#0f1724;text-decoration:none;font:500 15px Inter,sans-serif;background:none;border:0;cursor:pointer}
+.emm a:hover,.emm button:hover{background:#e6eef8}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -90,8 +176,8 @@ nav a:hover{color:#fff}
       <div class="cred">PharmD · MS Health Informatics · Clinical Data Management</div>
     </div>
     <div>
-      <p class="pitch">Clinical research data management professional with 5+ years across CRO, hospital and academic settings, taking trial data from database build and UAT through cleaning, reconciliation and lock support in Medidata Rave, REDCap and OnCore.</p>
-      <div class="btns"><a class="btn p" href="https://www.linkedin.com/in/shalinithakur23/">Connect on LinkedIn</a><a class="btn" href="mailto:shalinitakur23@gmail.com">Email me</a></div>
+      <p class="pitch">Clinical research data management professional with 6 years across CRO, hospital and academic settings, taking trial data from database build and UAT through cleaning, reconciliation and lock support in Medidata Rave, REDCap and OnCore.</p>
+      <div class="btns"><a class="btn p" href="https://www.linkedin.com/in/shalinithakur23/">Connect on LinkedIn</a><span class="em"><button type="button" class="btn emb" aria-expanded="false">Email me</button><span class="emm" hidden><a href="https://mail.google.com/mail/?view=cm&amp;to=shalinitakur23@gmail.com" target="_blank" rel="noopener">Write in Gmail</a><a href="https://outlook.live.com/mail/0/deeplink/compose?to=shalinitakur23@gmail.com" target="_blank" rel="noopener">Write in Outlook</a><a href="mailto:shalinitakur23@gmail.com">Open my mail app</a><button type="button" class="cp">Copy email address</button></span></span></div>
       <div class="loc">Madison, WI · Open to relocation anywhere in the U.S.</div>
     </div>
     </div>
@@ -101,13 +187,13 @@ nav a:hover{color:#fff}
       <rect x="96" y="22" width="232" height="232" rx="14" fill="#0f3a63" stroke="#3b6d99" stroke-width="1.5"/>
       <rect x="96" y="22" width="232" height="40" rx="14" fill="#174b7a"/><rect x="96" y="48" width="232" height="14" fill="#174b7a"/>
       <circle cx="120" cy="42" r="7" fill="#8cc8ff"/><rect x="136" y="38" width="96" height="8" rx="4" fill="#cfe3f7"/>
-      <rect x="122" y="86" width="54" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="80" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path d="M290 89 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="116" width="70" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="110" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path d="M290 119 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="146" width="46" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="140" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><circle cx="297" cy="149" r="9" fill="#ff6b78"/><text x="297" y="153.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0a2a4a" font-family="Inter,sans-serif">Q</text><rect x="122" y="176" width="62" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="170" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path d="M290 179 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="206" width="50" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="200" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path d="M290 209 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="236" width="66" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="230" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/>
+      <rect x="122" y="86" width="54" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="80" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path class="ck" style="animation-delay:0.9s" d="M290 89 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="116" width="70" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="110" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path class="ck" style="animation-delay:1.3s" d="M290 119 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="146" width="46" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="140" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><g class="qq"><circle cx="297" cy="149" r="9" fill="#ff6b78"/><text x="297" y="153.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0a2a4a" font-family="Inter,sans-serif">Q</text></g><path class="qok" d="M290 149 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="176" width="62" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="170" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path class="ck" style="animation-delay:1.8s" d="M290 179 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="206" width="50" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="200" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/><path class="ck" style="animation-delay:2.2s" d="M290 209 l5 5 l9 -10" fill="none" stroke="#8cc8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="122" y="236" width="66" height="7" rx="3.5" fill="#5f8fbf"/><rect x="200" y="230" width="80" height="19" rx="5" fill="#0a2a4a" stroke="#2f5f8f"/>
       <rect x="236" y="196" width="148" height="118" rx="12" fill="#ffffff"/>
       <rect x="252" y="212" width="60" height="7" rx="3.5" fill="#c9d6e4"/>
-      <rect x="256" y="272" width="16" height="26" rx="2" fill="#9cc3e8"/><rect x="280" y="258" width="16" height="40" rx="2" fill="#5f9bd6"/><rect x="304" y="244" width="16" height="54" rx="2" fill="#2f74b8"/><rect x="328" y="230" width="16" height="68" rx="2" fill="#0b4f8a"/>
-      <path d="M264 262 L288 248 L312 236 L336 222 L360 214" fill="none" stroke="#c1121f" stroke-width="2" stroke-linecap="round"/><circle cx="360" cy="214" r="3.5" fill="#c1121f"/>
-      <g transform="rotate(-35 352 52)"><rect x="326" y="40" width="52" height="24" rx="12" fill="#ffffff"/><path d="M352 40 h14 a12 12 0 0 1 0 24 h-14 z" fill="#ff6b78"/></g>
-    </svg>
+      <rect class="bar" style="animation-delay:0.20s" x="256" y="272" width="16" height="26" rx="2" fill="#9cc3e8"/><rect class="bar" style="animation-delay:0.35s" x="280" y="258" width="16" height="40" rx="2" fill="#5f9bd6"/><rect class="bar" style="animation-delay:0.50s" x="304" y="244" width="16" height="54" rx="2" fill="#2f74b8"/><rect class="bar" style="animation-delay:0.65s" x="328" y="230" width="16" height="68" rx="2" fill="#0b4f8a"/>
+      <path class="trend" pathLength="1" d="M264 262 L288 248 L312 236 L336 222 L360 214" fill="none" stroke="#c1121f" stroke-width="2" stroke-linecap="round"/><circle class="tip" cx="360" cy="214" r="3.5" fill="#c1121f"/>
+      <g class="pill"><g transform="rotate(-35 352 52)"><rect x="326" y="40" width="52" height="24" rx="12" fill="#ffffff"/><path d="M352 40 h14 a12 12 0 0 1 0 24 h-14 z" fill="#ff6b78"/></g></g>
+    <rect class="scan" x="104" y="70" width="216" height="2" rx="1" fill="#8cc8ff" opacity=".5"/></svg>
   </div>
 
   <div class="career">
@@ -121,7 +207,7 @@ nav a:hover{color:#fff}
   </div>
 
   <div class="figs">
-    <div><strong>5+ yrs</strong><span>Clinical research data management experience</span></div>
+    <div><strong>6 yrs</strong><span>Clinical research data management experience</span></div>
     <div><strong>12+</strong><span>Phase II–IV and observational trials</span></div>
     <div><strong>350+</strong><span>Participants in a longitudinal study</span></div>
     <div><strong>0</strong><span>Observations at a USFDA site audit</span></div>
@@ -148,7 +234,7 @@ nav a:hover{color:#fff}
 @media(max-width:800px){.read{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="lifecycle"><div class="wrap">
-  <h2>Coverage across the clinical data lifecycle</h2>
+  <h2><svg class="ico i-cyc" viewBox="0 0 40 40" aria-hidden="true"><g class="spin"><path d="M20 6a14 14 0 0 1 13 9" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><path d="M34 20a14 14 0 0 1-9 13" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><path d="M20 34a14 14 0 0 1-13-9" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><path d="M6 20a14 14 0 0 1 9-13" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="15" r="2.6" fill="var(--red)"/></g><circle cx="20" cy="20" r="4" fill="var(--blue)"/></svg>Coverage across the clinical data lifecycle</h2>
   <p class="lead">Each row is a role, each column a stage of trial data management, filled in where I did the work hands-on. Taken together, they cover every stage, from site start-up to analysis-ready data.</p>
   <div class="scroll"><table class="mx" id="mx">
     <thead><tr><th></th><th>Start-up and site setup</th><th>Database build and UAT</th><th>Data capture</th><th>Cleaning and queries</th><th>Reconciliation</th><th>Standards and coding</th><th>Lock and close-out</th><th>Reporting and analysis</th></tr></thead>
@@ -200,8 +286,8 @@ nav a:hover{color:#fff}
 @media(max-width:820px){.case{grid-template-columns:minmax(0,1fr)}.case.flip .vis{order:0}.pad{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.pkv{grid-template-columns:repeat(2,minmax(0,1fr))}</style>
 <section class="band cases" id="case-studies"><div class="wrap">
-  <h2>Case studies</h2>
-  <p class="lead">Problem, approach and result for six pieces of work. Study names and participant data are left out on purpose.</p>
+  <h2><svg class="ico i-mag" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="24" width="5" height="10" rx="1" fill="var(--blue)" opacity=".45"/><rect x="13" y="18" width="5" height="16" rx="1" fill="var(--blue)" opacity=".65"/><rect x="21" y="12" width="5" height="22" rx="1" fill="var(--blue)"/><g class="sweep"><circle cx="24" cy="16" r="7" fill="none" stroke="var(--red)" stroke-width="2.6"/><path d="M29 21l6 6" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/></g></svg>Case studies</h2>
+  <p class="lead">Problem, approach and result for seven pieces of work. Study names and participant data are left out on purpose.</p>
 
   <article class="case">
     <div class="vis">
@@ -301,6 +387,23 @@ nav a:hover{color:#fff}
 
   <article class="case">
     <div class="vis">
+      <div class="sysd" aria-label="Bedside assessment leads to REDCap entry and then data review">
+        <div class="r3">
+          <div class="t"><b>Bedside</b><span>Delirium and cognitive assessments</span></div>
+          <div class="t"><b>REDCap</b><span>Scores entered and managed</span></div>
+          <div class="t"><b>Review</b><span>Scoring errors caught early</span></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="kind">UW–Madison · 2024–present</div>
+      <h3>From bedside assessment to clean data</h3>
+      <p class="big">I administer delirium and cognitive assessments to study participants, then manage the resulting data in REDCap, so I understand how scoring errors happen at the source and how to catch them in data review.</p>
+    </div>
+  </article>
+
+  <article class="case flip">
+    <div class="vis">
       <div class="pk"><svg id="pk" role="img" aria-label="Bedaquiline plasma concentration over 24 hours, peaking at about 2,523 ng/mL at 4 hours"></svg></div>
       <div class="pkv">
         <div><strong>2,523</strong><span>Cmax, ng/mL</span></div>
@@ -323,7 +426,7 @@ nav a:hover{color:#fff}
     </div>
   </article>
 
-  <article class="case flip">
+  <article class="case">
     <div class="vis">
       <div class="waffle" id="waffle" aria-label="About 58 of every 100 patients showed no cognitive impairment"></div>
       <div class="wnum"><strong>≈58%</strong><span>Showed no cognitive impairment on MMSE (n=253)</span></div>
@@ -343,29 +446,42 @@ nav a:hover{color:#fff}
 
 <style>
 .roles{margin-top:30px;border-top:3px solid var(--ink)}
-.role{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px 36px;padding:28px 0;border-bottom:1px solid var(--rule);transition:opacity .2s}
+.role{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) minmax(0,15em);gap:12px 36px;padding:28px 0;border-bottom:1px solid var(--rule);transition:opacity .2s}
 .when{font-weight:600;white-space:nowrap}
 .org{font-size:14px;color:var(--mute);margin-top:4px;line-height:1.4}
 .role h3{font-size:22px;font-weight:600}
 .role ul{margin:12px 0 0;padding-left:1.2em;list-style:disc}
 .role li{margin:0 0 8px;max-width:72ch;font-size:15.5px;padding-left:4px}
 .role li::marker{color:var(--blue)}
+@media(max-width:1000px){.role{grid-template-columns:minmax(0,13em) minmax(0,1fr)}.rbox{display:none}}
 @media(max-width:760px){.role{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="experience"><div class="wrap">
-  <h2>Experience</h2>
+  <h2><svg class="ico i-clip" viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="6" width="24" height="30" rx="3" fill="none" stroke="var(--blue)" stroke-width="2.6"/><rect x="14" y="3" width="12" height="6" rx="2" fill="var(--blue)"/><path d="M13 17h8M13 24h8M13 31h6" stroke="var(--blue)" stroke-width="2.2" stroke-linecap="round" opacity=".6"/><path class="tick" d="M24 17l2 2 4-4M24 24l2 2 4-4" fill="none" stroke="var(--red)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Experience</h2>
   <div class="roles">
     <article class="role" id="r-uw" data-k="uw">
       <div><div class="when">Sep 2024 – Present</div><div class="org">University of Wisconsin–Madison, Dept. of Anesthesiology</div></div>
       <div><h3>Clinical Research Coordinator II</h3><ul>
         <li>End-to-end EDC data management for a longitudinal postoperative delirium study: OnCore calendars linked to Epic, REDCap instruments, SQL reports and query resolution.</li>
         <li>Validate cohorts against inclusion/exclusion criteria across Epic, OnCore and REDCap.</li>
+        <li>Administer the delirium and neurocognitive battery (3D-CAM, CAM-ICU, MoCA, RBANS, Trail Making Test A/B, NIH Toolbox) at baseline and postoperative visits, then manage the scores in REDCap, so scoring and entry errors get caught at the source.</li>
         <li>Collect 256-channel EEG with ECG and Tobii pupillometry from 300+ participants; part of a 3-person team on the Python processing pipeline (MNE-Python, pandas, NumPy).</li>
         <li>Biomarker analysis in R; Tableau recruitment dashboard; authored the REDCap cleaning SOP; IRB continuing reviews.</li></ul></div>
+      <div class="rbox"><svg class="rart" viewBox="0 0 180 130" aria-label="Brain with a live heartbeat trace" role="img">
+<rect x="6" y="8" width="168" height="114" rx="14" fill="var(--chip)"/>
+<path d="M66 24c-14 0-22 10-20 22-8 4-10 16-2 22 0 12 12 18 22 14 6 8 20 8 24 0V24c-6-6-16-6-24 0z" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<path d="M114 24c14 0 22 10 20 22 8 4 10 16 2 22 0 12-12 18-22 14-6 8-20 8-24 0V24c6-6 16-6 24 0z" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<path d="M16 108h40l6-12 8 22 8-30 6 20h80" fill="none" stroke="var(--red)" stroke-width="1.6" opacity=".25" stroke-linejoin="round"/><path class="ecg" pathLength="100" d="M16 108h40l6-12 8 22 8-30 6 20h80" fill="none" stroke="var(--red)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
     </article>
     <article class="role" id="r-ms" data-k="ms">
       <div><div class="when">2022 – 2024</div><div class="org">Grand Valley State University, MI</div></div>
       <div><h3>MS, Health Informatics</h3><ul><li>Pursued a Master of Science in Health Informatics and graduated with a 3.6/4.0 GPA.</li></ul></div>
+      <div class="rbox"><svg class="rart" viewBox="0 0 180 130" aria-label="Graduation cap over an open book" role="img">
+<rect x="6" y="8" width="168" height="114" rx="14" fill="var(--chip)"/>
+<path d="M40 82c20-8 36-6 50 2 14-8 30-10 50-2v26c-20-8-36-6-50 2-14-8-30-10-50-2z" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/><path d="M90 84v26" stroke="var(--blue)" stroke-width="3"/>
+<g class="capb"><path d="M50 44l40-18 40 18-40 18z" fill="var(--blue)"/><path d="M66 52v12c0 6 12 10 24 10s24-4 24-10V52l-24 10z" fill="var(--blue)" opacity=".55"/><g class="tas"><path d="M126 46v18" stroke="var(--red)" stroke-width="2.4"/><circle cx="126" cy="66" r="3.5" fill="var(--red)"/></g></g>
+</svg></div>
     </article>
     <article class="role" id="r-ps" data-k="ps">
       <div><div class="when">Dec 2020 – Jul 2022</div><div class="org">Pharmaspectra, an IQVIA business · Chennai</div></div>
@@ -374,14 +490,33 @@ nav a:hover{color:#fff}
         <li>SQL extraction and validation for 100+ pharma/biotech client initiatives; root-cause analysis of recurring data errors with SQL, Veeva Vault, Python and R.</li>
         <li>Reviewed DMPs and edit-check specs, executed UAT on edit checks, reconciled vendor data transfers.</li>
         <li>Led KOL profiling for 1,000+ experts; trained 50+ junior analysts on data integrity and QC.</li></ul></div>
+      <div class="rbox"><svg class="rart" viewBox="0 0 180 130" aria-label="Raw data rows mapped into a standardized table" role="img">
+<rect x="6" y="8" width="168" height="114" rx="14" fill="var(--chip)"/>
+<rect x="20" y="26" width="50" height="78" rx="6" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+<rect x="110" y="26" width="50" height="78" rx="6" fill="var(--blue)"/>
+<path d="M28 42h34M28 58h26M28 74h30M28 90h22" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<path d="M118 42h34M118 58h34M118 74h34M118 90h34" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+<path d="M74 65h30" stroke="var(--blue)" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="mv m1" cx="76" cy="65" r="4" fill="var(--red)"/><circle class="mv m2" cx="76" cy="65" r="4" fill="var(--red)"/>
+<text x="135" y="118" text-anchor="middle" font-size="11" font-weight="600" fill="var(--blue)" font-family="Inter,sans-serif">SDTM</text>
+</svg></div>
     </article>
     <article class="role" id="r-asha" data-k="asha">
       <div><div class="when">Nov 2019 – Nov 2020</div><div class="org">Asha Hospitals · Hyderabad</div></div>
       <div><h3>Clinical Research Coordinator</h3><ul>
         <li>CRC for 12+ psychiatry trials (Phase II–IV, bioavailability, observational), up to 3 at once, under USFDA and EMA oversight.</li>
+        <li>Administered psychiatric rating scales (PANSS, HAM-D, MADRS, HAM-A, CGI) as efficacy assessments in schizophrenia, depression and anxiety trials, and entered the scores into EDC.</li>
         <li>EDC capture, randomization and query resolution in Medidata Rave, iMedidata, Clinion, Bizzinet, Octalsoft, ARS, Cenduit and ERT; set up site user access and trained staff.</li>
         <li>Reconciled AE/SAE records against sponsor EDC and safety data; supported MedDRA and WHODrug coding review; validated ICD-10 and CPT coding.</li>
         <li>Maintained 21 CFR Part 11-compliant records and change-controlled CRF updates.</li></ul></div>
+      <div class="rbox"><svg class="rart" viewBox="0 0 180 130" aria-label="Rating scale clipboard with a capsule" role="img">
+<rect x="6" y="8" width="168" height="114" rx="14" fill="var(--chip)"/>
+<rect x="34" y="22" width="78" height="92" rx="8" fill="none" stroke="var(--blue)" stroke-width="2.6"/><rect x="56" y="16" width="34" height="12" rx="4" fill="var(--blue)"/>
+<g><rect x="46" y="44" width="54" height="7" rx="3.5" fill="var(--blue)" opacity=".2"/><rect class="sc s1" x="46" y="44" width="54" height="7" rx="3.5" fill="var(--blue)"/>
+<rect x="46" y="62" width="54" height="7" rx="3.5" fill="var(--blue)" opacity=".2"/><rect class="sc s2" x="46" y="62" width="54" height="7" rx="3.5" fill="var(--blue)"/>
+<rect x="46" y="80" width="54" height="7" rx="3.5" fill="var(--blue)" opacity=".2"/><rect class="sc s3" x="46" y="80" width="54" height="7" rx="3.5" fill="var(--red)"/></g>
+<g class="cap2"><g transform="rotate(-30 140 60)"><rect x="120" y="50" width="42" height="20" rx="10" fill="#fff" stroke="var(--blue)" stroke-width="2"/><path d="M141 50h11a10 10 0 0 1 0 20h-11z" fill="var(--red)"/></g></g>
+</svg></div>
     </article>
     <article class="role" id="r-med" data-k="med">
       <div><div class="when">Aug 2018 – Aug 2019</div><div class="org">Medicare Super Speciality Hospitals · Warangal</div></div>
@@ -389,6 +524,13 @@ nav a:hover{color:#fff}
         <li>Built and deployed REDCap databases (data dictionaries, forms, validation logic) and supported Medidata Rave capture.</li>
         <li>Enrollment documentation for 200+ participants; 100+ surveys and AMR assessments coded in ICD, SNOMED, RxNorm, LOINC and CPT.</li>
         <li>SQL and EHR reports on recruitment, retention and adverse events at 95% data accuracy across 300+ patients.</li></ul></div>
+      <div class="rbox"><svg class="rart" viewBox="0 0 180 130" aria-label="Database with a form being built" role="img">
+<rect x="6" y="8" width="168" height="114" rx="14" fill="var(--chip)"/>
+<path d="M24 38v58a26 9 0 0 0 52 0V38" fill="none" stroke="var(--blue)" stroke-width="2.6"/><ellipse cx="50" cy="38" rx="26" ry="9" fill="var(--blue)"/><path d="M24 58a26 9 0 0 0 52 0M24 78a26 9 0 0 0 52 0" fill="none" stroke="var(--blue)" stroke-width="2" opacity=".6"/>
+<rect x="94" y="24" width="68" height="84" rx="8" fill="#fff" stroke="var(--blue)" stroke-width="2"/>
+<rect class="fb f1" x="104" y="38" width="48" height="10" rx="3" fill="var(--blue)" opacity=".8"/><rect class="fb f2" x="104" y="56" width="48" height="10" rx="3" fill="var(--blue)" opacity=".6"/><rect class="fb f3" x="104" y="74" width="48" height="10" rx="3" fill="var(--blue)" opacity=".4"/>
+<path class="fck" d="M120 96l6 6 12-12" fill="none" stroke="var(--red)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
     </article>
   </div>
 </div></section>
@@ -419,7 +561,7 @@ nav a:hover{color:#fff}
 .reset{margin-top:12px;font:600 14px Inter,sans-serif;background:none;border:0;color:var(--blue);cursor:pointer;padding:8px 0;min-height:44px}
 @media(max-width:860px){.sgrid,</style>
 <section class="band skills" id="skills"><div class="wrap">
-  <h2>Skills, traced to where I used them</h2>
+  <h2><svg class="ico i-flask" viewBox="0 0 40 40" aria-hidden="true"><path d="M15 5h10M17 5v10l-9 16a3 3 0 0 0 3 4h18a3 3 0 0 0 3-4l-9-16V5" fill="none" stroke="var(--blue)" stroke-width="2.6" stroke-linejoin="round"/><path d="M11 27h18l3 5a2 2 0 0 1-2 3H10a2 2 0 0 1-2-3z" fill="var(--blue)" opacity=".35"/><circle class="bub b1" cx="17" cy="29" r="1.8" fill="var(--red)"/><circle class="bub b2" cx="22" cy="31" r="1.4" fill="var(--blue)"/><circle class="bub b3" cx="25" cy="28" r="1.6" fill="var(--red)"/></svg>Skills, traced to where I used them</h2>
   <p class="lead">Pick a skill to see the roles where I used it.</p>
   <div class="sgrid">
     <div class="pick" id="pick"></div>
@@ -433,6 +575,7 @@ nav a:hover{color:#fff}
     <div class="srow"><h3>Reporting and analytics</h3><p><span>SQL</span><i> · </i><span>R</span><i> · </i><span>Python (pandas, NumPy, matplotlib, MNE-Python)</span><i> · </i><span>MATLAB</span><i> · </i><span>Tableau</span><i> · </i><span>Power BI</span><i> · </i><span>Qlik Sense</span><i> · </i><span>Advanced Excel</span><i> · </i><span>Ad Hoc Reports and Data Extracts</span><i> · </i><span>Operational Metrics and Dashboards</span></p></div>
     <div class="srow"><h3>Data standards and coding</h3><p><span>CDISC (CDASH/SDTM)</span><i> · </i><span>MedDRA and WHODrug (Working Familiarity)</span><i> · </i><span>ICD-10 and CPT Coding Validation</span><i> · </i><span>SNOMED CT</span><i> · </i><span>LOINC</span><i> · </i><span>Data Dictionary and CRF Review</span></p></div>
     <div class="srow"><h3>Regulatory and compliance</h3><p><span>GCP</span><i> · </i><span>ICH E6</span><i> · </i><span>HIPAA</span><i> · </i><span>21 CFR Part 11</span><i> · </i><span>IRB Submissions and Continuing Review</span><i> · </i><span>Change Control</span><i> · </i><span>Internal Audits</span><i> · </i><span>Audit Readiness</span><i> · </i><span>RBQM</span></p></div>
+    <div class="srow"><h3>Clinical assessments</h3><p><span>Psychiatric Rating Scales (PANSS, HAM-D, MADRS, HAM-A, CGI)</span><i> · </i><span>Delirium Screening (3D-CAM, CAM-ICU)</span><i> · </i><span>Neurocognitive Testing (MoCA, RBANS, Trail Making Test A/B, NIH Toolbox)</span></p></div>
     <div class="srow"><h3>Research data</h3><p><span>Clinical Trial and EHR Data</span><i> · </i><span>Structured Datasets</span><i> · </i><span>Physiological Signal Data (EEG/ECG)</span><i> · </i><span>Eye-Tracking/Pupillometry (Tobii)</span></p></div>
     <div class="srow"><h3>Collaboration</h3><p><span>CROs, Vendors, PIs and Sponsors</span><i> · </i><span>Study Teams, Biostatistics and Programming</span><i> · </i><span>Safety and Regulatory Teams</span><i> · </i><span>Requirements Gathering</span><i> · </i><span>Timeline, Deliverable and Budget Tracking</span><i> · </i><span>Stakeholder Communication</span></p></div>
   </div>
@@ -446,7 +589,7 @@ nav a:hover{color:#fff}
 @media(max-width:900px){.edu{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="education"><div class="wrap">
-  <h2 style="margin-bottom:26px">Education and credentials</h2>
+  <h2 style="margin-bottom:26px"><svg class="ico i-cap" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 15l17-8 17 8-17 8z" fill="var(--blue)"/><path d="M10 19v8c0 3 5 5 10 5s10-2 10-5v-8l-10 4z" fill="var(--blue)" opacity=".55"/><g class="tassel"><path d="M33 16v10" stroke="var(--red)" stroke-width="2"/><circle cx="33" cy="27" r="2.2" fill="var(--red)"/></g></svg>Education and credentials</h2>
   <div class="edu">
     <div><h3>Master of Science, Health Informatics</h3><p>Grand Valley State University, MI · 2022–2024 · GPA 3.6/4.0</p></div>
     <div><h3>Doctor of Pharmacy (PharmD)</h3><p>Chaitanya College of Pharmacy, India · 2014–2020 · GPA 4.0/4.0</p></div>
@@ -456,25 +599,36 @@ nav a:hover{color:#fff}
 
 <style>
 .contact{background:var(--deep);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:end}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:28px;align-items:end}
 .contact h2{color:#fff}
 .contact p{max-width:56ch;font-size:17px;color:#dbe7f3;margin:14px 0 0}
 .addr{font-size:15px;color:#a9c3dc;margin-top:14px}
 footer{background:var(--deep);color:#7fa6c9;font-size:13px;padding:0 max(5vw,16px) 22px}
+@media(max-width:900px){.contact .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lab{display:none}}
 @media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band contact" id="contact"><div class="wrap">
   <div><h2>Let's talk</h2><p>I'm looking for Clinical Data Manager, Clinical Data Analyst and Clinical Informatics roles, and I'm open to relocating anywhere in the U.S.</p></div>
-  <div><div class="btns"><a class="btn p" href="https://www.linkedin.com/in/shalinithakur23/">Connect on LinkedIn</a><a class="btn" href="mailto:shalinitakur23@gmail.com">Email me</a></div><div class="addr">shalinitakur23@gmail.com</div></div>
+  <div><div class="btns"><a class="btn p" href="https://www.linkedin.com/in/shalinithakur23/">Connect on LinkedIn</a><span class="em"><button type="button" class="btn emb" aria-expanded="false">Email me</button><span class="emm" hidden><a href="https://mail.google.com/mail/?view=cm&amp;to=shalinitakur23@gmail.com" target="_blank" rel="noopener">Write in Gmail</a><a href="https://outlook.live.com/mail/0/deeplink/compose?to=shalinitakur23@gmail.com" target="_blank" rel="noopener">Write in Outlook</a><a href="mailto:shalinitakur23@gmail.com">Open my mail app</a><button type="button" class="cp">Copy email address</button></span></span></div><div class="addr">shalinitakur23@gmail.com</div></div>
+  <svg class="lab" viewBox="0 0 260 190" role="img" aria-label="Illustration of a researcher at a laptop with a microscope and flask">
+      <rect x="10" y="150" width="240" height="8" rx="4" fill="#1c4f7d"/>
+      <rect x="40" y="158" width="8" height="28" fill="#16456f"/><rect x="212" y="158" width="8" height="28" fill="#16456f"/>
+      <g class="who"><circle cx="78" cy="78" r="15" fill="#f1c9a5"/><path d="M63 76a15 15 0 0 1 30-4c-6-6-20-7-30 4z" fill="#1b2a3a"/><path d="M58 150c0-30 8-50 20-50s22 18 26 34l-10 4-6-12v24z" fill="#8cc8ff"/></g>
+      <path d="M100 150l12-40h62l-10 40z" fill="#cfe3f7"/><rect x="117" y="116" width="50" height="28" rx="2" fill="#0a2a4a"/>
+      <rect class="lb l1" x="124" y="130" width="6" height="10" fill="#8cc8ff"/><rect class="lb l2" x="134" y="126" width="6" height="14" fill="#8cc8ff"/><rect class="lb l3" x="144" y="122" width="6" height="18" fill="#ff6b78"/><rect class="lb l4" x="154" y="128" width="6" height="12" fill="#8cc8ff"/>
+      <g transform="translate(186 92)"><rect x="6" y="50" width="30" height="8" rx="2" fill="#cfe3f7"/><path d="M14 50l4-30 10 2-2 28z" fill="#8cc8ff"/><rect x="12" y="8" width="10" height="18" rx="3" transform="rotate(12 17 17)" fill="#cfe3f7"/><circle cx="26" cy="42" r="5" fill="#1c4f7d"/></g>
+      <g transform="translate(20 108)"><path d="M10 0h12M12 0v14l-10 22a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4l-10-22V0" fill="none" stroke="#cfe3f7" stroke-width="2.4"/><path d="M6 30h20l4 7H2z" fill="#ff6b78" opacity=".8"/><circle class="bub b1" cx="12" cy="32" r="2" fill="#ffffff"/><circle class="bub b2" cx="18" cy="34" r="1.6" fill="#ffffff"/><circle class="bub b3" cx="22" cy="31" r="1.8" fill="#ffffff"/></g>
+      <g class="spark"><path d="M214 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#8cc8ff"/></g><g class="spark s2"><path d="M60 26l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#ff6b78"/></g>
+    </svg>
 </div></section>
 <footer><div class="wrap">© 2026 Shalini Thakur</div></footer>
 
 <script>
 {
 const rows=[
- {k:"uw",n:"UW–Madison",s:"2024–now",c:[0,[2,"OnCore calendars, REDCap"],[2,"350+ participants"],[2,"Queries, cleaning SOP"],0,0,0,[2,"SQL, Tableau, R"]]},
- {k:"ps",n:"Pharmaspectra",s:"CRO, 2020–22",c:[0,[2,"Edit-check UAT"],0,[2,"Data validation"],[2,"Vendor transfers"],[2,"SDTM, CDASH"],0,[2,"SQL, Power BI, Qlik Sense"]]},
- {k:"asha",n:"Asha Hospitals",s:"Site, 2019–20",c:[[2,"Site visits, EDC access"],[2,"CRF amendments"],[2,"12+ trials"],[2,"Query and DCF resolution"],[2,"AE/SAE vs. safety data"],[2,"MedDRA, ICD-10, CPT"],[2,"Close-out visits"],0]},
+ {k:"uw",n:"UW–Madison",s:"2024–now",c:[0,[2,"OnCore calendars, REDCap"],[2,"350+ participants, clinical assessments"],[2,"Queries, cleaning SOP"],0,0,0,[2,"SQL, Tableau, R, Python, MATLAB"]]},
+ {k:"ps",n:"Pharmaspectra",s:"CRO, 2020–22",c:[0,[2,"Edit-check UAT"],0,[2,"Data validation"],[2,"Vendor transfers"],[2,"SDTM, CDASH"],0,[2,"SQL, Python, R, Power BI, Qlik Sense"]]},
+ {k:"asha",n:"Asha Hospitals",s:"Site, 2019–20",c:[[2,"Site visits, EDC access"],[2,"CRF amendments"],[2,"12+ trials, psychiatric rating scales"],[2,"Query and DCF resolution"],[2,"AE/SAE vs. safety data"],[2,"MedDRA, ICD-10, CPT"],[2,"Close-out visits"],0]},
  {k:"med",n:"Medicare",s:"Site, 2018–19",c:[0,[2,"REDCap databases"],[2,"200+ enrollments"],[2,"Validation logic"],0,[2,"ICD, SNOMED, LOINC"],0,[2,"SQL, EHR reports"]]}
 ];
 document.getElementById("mxb").innerHTML=rows.map(r=>`<tr data-k="${r.k}"><th>${r.n}<small>${r.s}</small></th>${r.c.map(v=>v?`<td><span class="cell${v[0]===1?" sup":""}">${v[1]}${v[0]===1?"<small>Supported</small>":""}</span></td>`:'<td><span class="none">–</span></td>').join("")}</tr>`).join("");
@@ -543,6 +697,15 @@ const drawPK=()=>{
 };
 const pro=new ResizeObserver(drawPK);pro.observe(pk);
 }
+
+{const rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!rm)document.querySelectorAll(".figs strong").forEach(el=>{const m=el.textContent.match(/^(\d+)(.*)$/);if(!m)return;const t=+m[1],suf=m[2];if(!t)return;const t0=performance.now(),d=1400;const step=n=>{const p=Math.min(1,(n-t0)/d),v=Math.round(t*(1-(1-p)**3));el.textContent=v+suf;if(p<1)requestAnimationFrame(step);};el.textContent="0"+suf;requestAnimationFrame(step);});}
+
+{document.querySelectorAll(".em").forEach(w=>{const b=w.querySelector(".emb"),m=w.querySelector(".emm"),c=w.querySelector(".cp");
+b.addEventListener("click",e=>{e.stopPropagation();const o=m.hidden;document.querySelectorAll(".emm").forEach(x=>x.hidden=true);document.querySelectorAll(".emb").forEach(x=>x.setAttribute("aria-expanded","false"));m.hidden=!o;b.setAttribute("aria-expanded",String(o));});
+c.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("shalinitakur23@gmail.com");c.textContent="Copied!";}catch(err){c.textContent="shalinitakur23@gmail.com";}setTimeout(()=>{c.textContent="Copy email address"},2000);});});
+document.addEventListener("click",e=>{if(!e.target.closest(".em"))document.querySelectorAll(".emm").forEach(x=>x.hidden=true);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".emm").forEach(x=>x.hidden=true);});}
 </script>
 </body>
 </html>
